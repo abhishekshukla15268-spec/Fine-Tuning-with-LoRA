@@ -1,0 +1,1 @@
+FROM ./my_custom_tinyllama.gguf
